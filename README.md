@@ -3,6 +3,9 @@
 > [!IMPORTANT]
 > This resource is barebones and is intended to be used with an existing implementation of an inventory system or as the base of one.
 
+> [!IMPORTANT]
+> This resource is in the process of being deprecated and is no longer being actively developed. See [Native Suite](https://github.com/Senexis/RedM-Native-Suite) for the new efforts.
+
 ## Overview
 
 Native Satchel is a RedM resource that provides a fully native implementation of the satchel UI for Red Dead Redemption 2 multiplayer servers. This resource allows developers to create custom inventory systems using the game's original satchel interface, complete with categories, folders, item management, and all the visual elements players expect from the authentic Red Dead experience.
